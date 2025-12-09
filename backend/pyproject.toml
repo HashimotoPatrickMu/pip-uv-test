@@ -1,0 +1,4 @@
+# pyright configuration
+[tool.basedpyright]
+reportUndefinedVariable = true # Report undefined variables
+typeCheckingMode = "off"       # Choose from ["basic", "standard", "strict"]
